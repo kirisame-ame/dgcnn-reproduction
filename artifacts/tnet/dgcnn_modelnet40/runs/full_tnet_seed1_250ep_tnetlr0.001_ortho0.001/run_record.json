@@ -1,0 +1,31 @@
+{
+  "quick_run": false,
+  "seed": 1,
+  "tnet_initial_lr": 0.001,
+  "tnet_orthogonality_weight": 0.001,
+  "num_points": 1024,
+  "k_neighbors": 20,
+  "embedding_dims": 1024,
+  "epochs": 250,
+  "variants": [
+    "tnet"
+  ],
+  "train_objects_used": 9840,
+  "test_objects_used": 2468,
+  "dataset_totals": {
+    "train": 9840,
+    "test": 2468
+  },
+  "torch_version": "2.11.0+cu130",
+  "cuda_version": "13.0",
+  "gpu_names": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "clean_metrics": {
+    "tnet": {
+      "overall_accuracy": 0.9294975688816856,
+      "mean_class_accuracy": 0.9025755813953488
+    }
+  }
+}
